@@ -1,0 +1,116 @@
+global:
+  scrape_interval: 5s        # how often Prometheus scrapes metrics
+  evaluation_interval: 5s    # how often to evaluate alert rules (if any)
+
+scrape_configs:
+
+  # --- Scrape fog node simulators ---
+  - job_name: 'autofog_nodes'
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - host.docker.internal:10000
+          - host.docker.internal:10001
+          - host.docker.internal:10002
+          - host.docker.internal:10003
+          - host.docker.internal:10004
+          - host.docker.internal:10005
+          - host.docker.internal:10006
+          - host.docker.internal:10007
+          - host.docker.internal:10008
+          - host.docker.internal:10009
+          - host.docker.internal:10010
+          - host.docker.internal:10011
+          - host.docker.internal:10012
+          - host.docker.internal:10013
+          - host.docker.internal:10014
+          - host.docker.internal:10015
+          - host.docker.internal:10016
+          - host.docker.internal:10017
+          - host.docker.internal:10018
+          - host.docker.internal:10019
+          - host.docker.internal:10020
+          - host.docker.internal:10021
+          - host.docker.internal:10022
+          - host.docker.internal:10023
+          - host.docker.internal:10024
+          - host.docker.internal:10025
+          - host.docker.internal:10026
+          - host.docker.internal:10027
+          - host.docker.internal:10028
+          - host.docker.internal:10029
+          - host.docker.internal:10030
+          - host.docker.internal:10031
+          - host.docker.internal:10032
+          - host.docker.internal:10033
+          - host.docker.internal:10034
+          - host.docker.internal:10035
+          - host.docker.internal:10036
+          - host.docker.internal:10037
+          - host.docker.internal:10038
+          - host.docker.internal:10039
+          - host.docker.internal:10040
+          - host.docker.internal:10041
+          - host.docker.internal:10042
+          - host.docker.internal:10043
+          - host.docker.internal:10044
+          - host.docker.internal:10045
+          - host.docker.internal:10046
+          - host.docker.internal:10047
+          - host.docker.internal:10048
+          - host.docker.internal:10049
+          - host.docker.internal:10050
+          - host.docker.internal:10051
+          - host.docker.internal:10052
+          - host.docker.internal:10053
+          - host.docker.internal:10054
+          - host.docker.internal:10055
+          - host.docker.internal:10056
+          - host.docker.internal:10057
+          - host.docker.internal:10058
+          - host.docker.internal:10059
+          - host.docker.internal:10060
+          - host.docker.internal:10061
+          - host.docker.internal:10062
+          - host.docker.internal:10063
+          - host.docker.internal:10064
+          - host.docker.internal:10065
+          - host.docker.internal:10066
+          - host.docker.internal:10067
+          - host.docker.internal:10068
+          - host.docker.internal:10069
+          - host.docker.internal:10070
+          - host.docker.internal:10071
+          - host.docker.internal:10072
+          - host.docker.internal:10073
+          - host.docker.internal:10074
+          - host.docker.internal:10075
+          - host.docker.internal:10076
+          - host.docker.internal:10077
+          - host.docker.internal:10078
+          - host.docker.internal:10079
+          - host.docker.internal:10080
+          - host.docker.internal:10081
+          - host.docker.internal:10082
+          - host.docker.internal:10083
+          - host.docker.internal:10084
+          - host.docker.internal:10085
+          - host.docker.internal:10086
+          - host.docker.internal:10087
+          - host.docker.internal:10088
+          - host.docker.internal:10089
+          - host.docker.internal:10090
+          - host.docker.internal:10091
+          - host.docker.internal:10092
+          - host.docker.internal:10093
+          - host.docker.internal:10094
+          - host.docker.internal:10095
+          - host.docker.internal:10096
+          - host.docker.internal:10097
+          - host.docker.internal:10098
+          - host.docker.internal:10099
+
+  # --- Scrape Prometheus itself ---
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
